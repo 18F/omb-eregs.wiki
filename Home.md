@@ -8,6 +8,6 @@ eRegulations is an open-source platform for making regulations easier to find, r
 
 Or, **you can view the live OMB site [here -- coming soon].**
 
-### Research documents:
+### Research documents
 
 - [Research plan](https://github.com/18F/omb-eregs/wiki/Research-Plan)
