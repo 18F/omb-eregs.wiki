@@ -36,9 +36,9 @@ An example of this is how definitions can spread across many documents:
 
 ## “Topics are the most important, not necessarily document type.”
 
-> “OMB puts out a mix of documents. I don’t understand why they choose one over the other.”
+> “OMB puts out a mix of documents. **I don’t understand why they choose one over the other.**”
 
-Although there are different levels of OMB guidance documents such as Circulars, Memorandas, Bulletins, etc… those at the agency level view all documents as equally important and addresses them on the same level. 
+Although there are different levels of OMB guidance documents such as Circulars, Memorandum, Bulletins, etc… those at the agency level view all documents as equally important and address them on the same level. 
 
 To help narrow down policies that apply to them, agency users focus on the topic of the policy or their “area of focus” to figure out which policies are important for them to pay attention to.
 
@@ -54,11 +54,13 @@ When looking at how policy changes or is updated over time, we heard the followi
 
 > “Yo-Yo guidance” [Policy direction seems to change every day/month/year…]
 
-From the policy writers, we heard a lot about how they try to gain feedback from various agencies before and during the policy drafting process. But from the agency user side, we heard requests for the ability to be more a part of the drafting process. Especially from those on the implementation level.
+From the policy writers, we heard a lot about how they try to gain feedback from various agencies before and during the policy drafting process. But from the agency user side, we heard requests to be brought into the drafting process more. Especially from those on the implementation level.
 
 > “Policy often not available for comment until it's 90% done.”
 
 ## Make up of policy documents
+
+Through this research we also asked about what specific policies are particularly helpful, or what parts of policy documents are more useful than others. This is what we heard:
 
 ### Good/Helpful
 
@@ -71,17 +73,17 @@ From the policy writers, we heard a lot about how they try to gain feedback from
   - Case studies
   - Checklists
 
-
 ### Bad/Not Useful
 
-- Heavy government language can make things hard to understand
-- Too many variations in documents
+> “They tend to write things in a way that make it harder to understand.”
 
-> “They tend to write things in a way that make it harder to understand”
-
+- Heavy government language can make things hard to understand.
+- Too many variations in documents.
 
 ### Missing?
 
+> “As a [day-to-day] user I’m looking for what OMB’s reasons are behind their requests.”
+
 - Understanding the “why” to a policy is important.
 
-> “As a [day-to-day] user I’m looking for what OMB’s reasons are behind their requests.”
+
