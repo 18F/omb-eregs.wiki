@@ -42,4 +42,46 @@ Although there are different levels of OMB guidance documents such as Circulars,
 
 To help narrow down policies that apply to them, agency users focus on the topic of the policy or their “area of focus” to figure out which policies are important for them to pay attention to.
 
-## More TBD
+## How do I keep up with policy changes overtime?
+
+We heard that agency users all have very different ways of finding out about new OMB policy. Some mentioned using social connections, or LRM reviews. Others mentioned finding out through commercial sources, but there does not seem to be one common way of finding out about new policy. We did hear OMB desk officers say that their agencies tend to know about new policies, but we did not get the same feeling from agency users.
+
+When looking at how policy changes or is updated over time, we heard the following sentiment:
+
+> “It gets updated as long as OMB cares to.”
+
+> “Ideally, OMB would update the guidance but that never happens.”
+
+> “Yo-Yo guidance” [Policy direction seems to change every day/month/year…]
+
+From the policy writers, we heard a lot about how they try to gain feedback from various agencies before and during the policy drafting process. But from the agency user side, we heard requests for the ability to be more a part of the drafting process. Especially from those on the implementation level.
+
+> “Policy often not available for comment until it's 90% done.”
+
+## Make up of policy documents
+
+### Good/Helpful
+
+> “Most encouraging things seen from OMB are policies that also put together a FAQ.”
+
+- In order to understand the scope of the policy and which actions they need to take to comply, the following are some formats that are or would be helpful:
+  - Keyword searches
+  - Tags
+  - How-to steps
+  - Case studies
+  - Checklists
+
+
+### Bad/Not Useful
+
+- Heavy government language can make things hard to understand
+- Too many variations in documents
+
+> “They tend to write things in a way that make it harder to understand”
+
+
+### Missing?
+
+- Understanding the “why” to a policy is important.
+
+> “As a [day-to-day] user I’m looking for what OMB’s reasons are behind their requests.”
