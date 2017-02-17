@@ -86,4 +86,9 @@ Through this research we also asked about what specific policies are particularl
 
 - Understanding the “why” to a policy is important.
 
+---
 
+##### General background
+
+- [Research plan](https://github.com/18F/omb-eregs/wiki/Research-Plan) 
+- [Findings](https://github.com/18F/omb-eregs/wiki/Findings)  < You are here
