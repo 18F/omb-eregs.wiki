@@ -3,6 +3,8 @@ This page serves as a central location to understand words, phrases, and acronym
 
 * OMB = White House **Office of Management and Budget**
 * eRegulations (eRegs) = A regulation parser, API, and viewer. More info [here](https://eregs.github.io/introduction/).
+* Requirement = A sentence that says a directive. Likely to be done for a certain reason by a specific date.
+* Policy = Document that contains one or many requirements.
 * ECFR = [Electronic code of federal regulations](http://www.ecfr.gov/cgi-bin/ECFR?page=browse)
 * Policy and guidance
 * Notice and comment
