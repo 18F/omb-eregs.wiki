@@ -6,7 +6,6 @@ This page serves as a central location to understand words, phrases, and acronym
 * Requirement = A sentence that says a directive. Likely to be done for a certain reason by a specific date.
 * Policy = Document that contains one or many requirements.  [An example of showing a full “policy doc” with the actual requirements highlighted in-line](https://omb-tests.app.cloud.gov/threads_docs.html)
 * ECFR = [Electronic code of federal regulations](http://www.ecfr.gov/cgi-bin/ECFR?page=browse)
-* Policy and guidance
 * CFPB = [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/). [ERegs](https://www.consumerfinance.gov/eregulations/) began with with [CFPB](https://cfpb.github.io/).
 * FEC = [Federal Election Commission](https://beta.fec.gov/)
 * ATF = Bureau of Alcohol, Tobacco, Firearms and Explosives [Utilized the eRegs platform.](https://atf-eregs.18f.gov/)
