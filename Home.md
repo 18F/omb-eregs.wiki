@@ -1,12 +1,10 @@
-# Welcome to the OMB eRegs Research Home!
+# Welcome to the OMB eRegs research wiki
 
 ### What is eRegulations?
 
 eRegulations is an open-source platform for making regulations easier to find, read, and understand. We digitally digest agency regulations and rules to present their built-in structure in a clean, readable form, including their changes over time.
 
-[You can learn more about the history, features, and background of the eRegulations platform at eregs.github.io](https://eregs.github.io/).
-
-Or, **you can view the live OMB site [here -- coming soon].**
+You can learn more about the history, features, and background of the eRegulations platform at [eregs.github.io](https://eregs.github.io/).
 
 ### Research documents
 
