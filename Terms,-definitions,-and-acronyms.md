@@ -15,3 +15,5 @@ This page serves as a central location to understand words, phrases, and acronym
 * CIO = Chief Information Officer
 * OFCIO = Office of the Chief Information Officer
 * ATO = Authority to operate
+* GC = OMB’s general counsel
+* OIRA = Office of Information and Regulatory Affairs
