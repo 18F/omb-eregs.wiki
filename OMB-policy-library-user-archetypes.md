@@ -1,0 +1,47 @@
+# OMB Policy Library user archetypes
+
+This is a living document of the user archetypes for the OMB policy library, to be updated as we learn more through user research. A user archetype is a research-based summary of findings about particular user groups – none of the descriptions represent any single individual.
+
+## Agency implementer (primary user)  
+Responsible for understanding and complying with OMB policy. 
+### Goals
+- Know what all the policies and requirements are that apply to their programs. 
+- Know how their agency has interpreted OMB policy.
+- Know about updates to policies and requirements that apply to their programs. 
+- Minimize time spent reading policies and requirements that don’t apply to them. 
+- Understand the intent and goal behind a specific policy. 
+- Translate what is broadly written in policy into day-to-day practices for their team. 
+- Be brought in for feedback while a policy is being drafted. 
+### Behaviors
+- Focuses on the topic of the policy or their “area of focus” to figure out which policies are important for them to pay attention to.
+- Focuses more on newer policies instead of older ones. “OMB doesn’t care about older policies, so why should I?”
+- Focuses more on their own agency’s documents that interpret OMB policy over the original policy. 
+- Shares requirements and policies with others in their agency, pointing out important sections.
+- Reads ‘between the lines’ of policies to interpret requirements that apply to their program. 
+### Pain points
+- Policy interpretations differ between agencies, offices within agencies, and between OMB and the Inspector General. This causes a lot of confusion, stress, and extra work for the people in agencies trying to comply with the policy.
+- Feels like they’re only asked for feedback on a new policy once it’s already 80 percent complete. 
+- Doesn’t have a clear source for learning about new policy changes and updates, it’s hard to stay current. 
+- There’s no clear way to find out about all the policies or requirements that apply to their program – it’s like - trying to find a needle in a haystack. 
+- Legalese. 
+- Finding the original documents can be logistically challenging – it’s often unclear who the originating body is and links to the documents are often broken. 
+## OMB desk officer (WIP)
+- Works with agencies to help them understand OMB policy and makes sure they are complying with it.
+### Goals
+- Field questions about policies from different agencies. 
+- Explain the history or the ‘why’ behind a policy to agency representatives. 
+### Behaviors
+### Pain points
+
+## OMB Policy library admin (WIP)
+Inputs existing OMB policies into the online policy library. 
+### Goals
+### Behaviors
+### Pain points
+
+## OMB Policy writer (WIP)
+Writes OMB policy and other guidance documents.
+### Goals
+- Get feedback from various agencies during the process of writing policy. 
+### Behaviors
+### Pain points
