@@ -10,3 +10,4 @@ You can learn more about the history, features, and background of the eRegulatio
 
 - [Research plan](https://github.com/18F/omb-eregs/wiki/Research-Plan)
 - [Findings](https://github.com/18F/omb-eregs/wiki/Findings)
+- [User archetypes](https://github.com/18F/omb-eregs/wiki/OMB-policy-library-user-archetypes)
