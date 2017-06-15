@@ -1,4 +1,3 @@
-# Framing questions workshop
 ## Estimated timeframe
 _60 – 90 minutes, depending on number of participants_
 ## Goals 
