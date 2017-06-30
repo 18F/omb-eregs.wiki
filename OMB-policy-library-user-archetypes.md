@@ -1,5 +1,3 @@
-# OMB Policy Library user archetypes
-
 This is a living document of the user archetypes for the OMB policy library, to be updated as we learn more through user research. A user archetype is a research-based summary of findings about particular user groups – none of the descriptions represent any single individual.
 
 ## Agency implementer (primary user)  
