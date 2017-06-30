@@ -1,5 +1,3 @@
-# OMB Policy Research Findings
-
 ## What policy applies to me?
 
 > “The hardest part is pulling the needle out of the haystack.”
