@@ -10,7 +10,7 @@ The policy library is built by the 18F team that also works on the eRegulations 
 
 ### Phase 1
 - [Phase 1 research plan](https://github.com/18F/omb-eregs/wiki/Research-Plan)
-- [Phase 1 research findings](https://github.com/18F/omb-eregs/wiki/Findings)
+- [Phase 1 research findings](https://github.com/18F/omb-eregs/wiki/OMB-policy-library-research-findings)
 
 ### Phase 2
 - [Framing questions workshop](https://github.com/18F/omb-eregs/wiki/Framing-questions-workshop)
