@@ -37,7 +37,7 @@ Inputs existing OMB policies into the online policy library.
 ### Behaviors
 ### Pain points
 
-## OMB Policy writer (WIP)
+## OMB Policy analyst (WIP)
 Writes OMB policy and other guidance documents.
 ### Goals
 - Get feedback from various agencies during the process of writing policy. 
