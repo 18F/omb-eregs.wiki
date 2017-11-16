@@ -14,12 +14,12 @@ This first engagement/phase focused on a similar activity as eRegs in that pdf d
 
 https://omb-eregs-demo.app.cloud.gov/requirements?policy__id__in=269&topics__id__in=
 
-[Snapshot of requirements based app](https://raw.githubusercontent.com/wiki/18F/omb-eregs/images/omb-eregs-demo.app.cloud.gov-requirements-policy__id__in=269&topics__id__in=.png)
+[Snapshot of requirements based app if ☝️ is not working.](https://raw.githubusercontent.com/wiki/18F/omb-eregs/images/omb-eregs-demo.app.cloud.gov-requirements-policy__id__in=269&topics__id__in=.png)
 
 The second phase was informed by a new product direction and supported [user feedback](https://github.com/18F/omb-eregs/wiki/Round-2-research-findings) that isolated requirements were not useful without the contextualization from the rest of the surrounding policy. This has led us to the current direction we are pursuing as of Nov 2017.
 
 https://omb-eregs-demo.app.cloud.gov/document/M-16-19
 
-[Snapshot of policy based app](https://raw.githubusercontent.com/wiki/18F/omb-eregs/images/omb-eregs-demo.app.cloud.gov-document-M-16-19.png)
+[Snapshot of policy based app if ☝️ is not working.](https://raw.githubusercontent.com/wiki/18F/omb-eregs/images/omb-eregs-demo.app.cloud.gov-document-M-16-19.png)
 
 :party_parrot:
