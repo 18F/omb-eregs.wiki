@@ -1,1 +1,1 @@
-OMB eRegulations is part of a larger platform. Find out more at https://github.com/18F/eregs-platform/wiki
+OMB eRegulations branched off from a larger platform. Find out more at https://github.com/18F/eregs-platform/wiki
