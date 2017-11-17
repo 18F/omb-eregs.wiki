@@ -32,8 +32,10 @@ Responsible for understanding and complying with OMB policy.
 ### Pain points
 
 ## OMB Policy library admin (WIP)
-Inputs existing OMB policies into the online policy library. 
+Inputs existing OMB policies into the online policy library – this person may be a contractor or may be a policy analyst. 
 ### Goals
+- Get policy documents entered into the policy library with no errors. 
+- Minimize effort needed to get documents into the policy library. 
 ### Behaviors
 ### Pain points
 
@@ -41,5 +43,6 @@ Inputs existing OMB policies into the online policy library.
 Writes OMB policy and other guidance documents.
 ### Goals
 - Get feedback from various agencies during the process of writing policy. 
+- Get new policies through the internal OMB approvals process. 
 ### Behaviors
 ### Pain points
