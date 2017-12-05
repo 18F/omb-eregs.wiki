@@ -16,3 +16,5 @@ Additionally, the following elements have the same semantics from HTML:
 ## Inline types
 
 * Footnote citations
+* External links
+* Inline requirements
