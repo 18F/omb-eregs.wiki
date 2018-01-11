@@ -12,10 +12,12 @@ Responsible for understanding and complying with OMB policy while fulfilling the
 - Translate what is broadly written in policy into day-to-day practices for their team. 
 - Be brought in for feedback while a policy is being drafted. 
 ### Behaviors
-- Focuses on the topic of the policy or their “area of focus” to figure out which policies are important for them to pay attention to.
-- Focuses on policies from a specific time period. For folks in IT, they mostly care about newer policies. “OMB doesn’t care about older policies, so why should I?” For folks in contracting, they may care more about the policy that was in place at the time a contract was signed. 
-- (Sometimes) Focuses more on their own agency’s documents that interpret OMB policy over the original policy. 
-- Shares requirements and policies with others in their agency, pointing out important sections.
+- Refers to policies or their “area of focus” to figure out which policies are important for them to pay attention to.
+- Seeks policies from a specific time period. For folks in IT, they mostly care about newer policies. “OMB doesn’t care about older policies, so why should I?” For folks in contracting, they may care more about the policy that was in place at the time a contract was signed. 
+- Seeks out policies by policy number or title. 
+- Searches by a word or phrase that they remember seeing in a policy. 
+- (Sometimes, usually more for the less experienced) Focuses more on their own agency’s documents that interpret OMB policy over the original policy. For example, new contracting officers may only consult the FAR (Federal Acquisition Regulation – the handbook on federal contracting) and never look at OMB policy. OMB policy can take up to two years to be incorporated into the FAR, but take effect as soon as they're issued. 
+- Shares specific parts of policies with others in their agency, pointing out important sections.
 - Reads ‘between the lines’ of policies to interpret requirements that apply to their program. 
 - Expert users may be very familiar with a specific policy, referring to the policy by the document number (for example, "M-16-19") and even navigating the policy by page (for example, "I usually refer to page five.") 
 ### Pain points
