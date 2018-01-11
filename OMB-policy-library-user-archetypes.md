@@ -1,8 +1,9 @@
 This is a living document of the user archetypes for the OMB policy library, to be updated as we learn more through user research. A user archetype is a research-based summary of findings about particular user groups – none of the descriptions represent any single individual.
 
 ## Agency implementer (primary user)  
-Responsible for understanding and complying with OMB policy. 
+Responsible for understanding and complying with OMB policy while fulfilling their agency's mission. 
 ### Goals
+- Do their job while complying with OMB policy. 
 - Know what all the policies and requirements are that apply to their programs. 
 - Know how their agency has interpreted OMB policy.
 - Know about updates to policies and requirements that apply to their programs. 
@@ -12,10 +13,11 @@ Responsible for understanding and complying with OMB policy.
 - Be brought in for feedback while a policy is being drafted. 
 ### Behaviors
 - Focuses on the topic of the policy or their “area of focus” to figure out which policies are important for them to pay attention to.
-- Focuses more on newer policies instead of older ones. “OMB doesn’t care about older policies, so why should I?”
-- Focuses more on their own agency’s documents that interpret OMB policy over the original policy. 
+- Focuses on policies from a specific time period. For folks in IT, they mostly care about newer policies. “OMB doesn’t care about older policies, so why should I?” For folks in contracting, they may care more about the policy that was in place at the time a contract was signed. 
+- (Sometimes) Focuses more on their own agency’s documents that interpret OMB policy over the original policy. 
 - Shares requirements and policies with others in their agency, pointing out important sections.
 - Reads ‘between the lines’ of policies to interpret requirements that apply to their program. 
+- Expert users may be very familiar with a specific policy, referring to the policy by the document number (for example, "M-16-19") and even navigating the policy by page (for example, "I usually refer to page five.") 
 ### Pain points
 - Policy interpretations differ between agencies, offices within agencies, and between OMB and the Inspector General. This causes a lot of confusion, stress, and extra work for the people in agencies trying to comply with the policy.
 - Feels like they’re only asked for feedback on a new policy once it’s already 80 percent complete. 
