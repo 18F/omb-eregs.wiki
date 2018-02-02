@@ -13,7 +13,7 @@
 ## [Research](Research-Overview)
 
 - [Research Plan](Research-Plan)
-- [User archetypes](Research:-User-Archetypes)
+- [User archetypes](Research-User-Archetypes)
 - User journeys
 - [Findings](Research:-Findings)
 - [Possible questions](Research:-Possible-Questions)
