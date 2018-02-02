@@ -15,8 +15,8 @@
 - [Research Plan](Research-Plan)
 - [User archetypes](User-Archetypes)
 - User journeys
-- [Findings](Research Findings)
-- [Possible questions](Possible-Questions)
+- [Findings](Research-Findings)
+- [Possible questions](Future-Research-Questions)
 - Policy document content model
 
 ## Development
