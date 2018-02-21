@@ -1,0 +1,3 @@
+[Mural of content model as seen to users in django](https://app.mural.ly/t/gsa6/m/gsa6/1517427998893/7d6b8e04109bce00bdf677b276dd337b280ef3af).
+
+Policy documents are not stored as a single blob of text in the database. Instead, each subparagraph of a document is stored as its own database entry. Then it stores their relationships as a [nested set model](https://en.wikipedia.org/wiki/Nested_set_model). (This is similar to a [docular](https://docs.google.com/presentation/d/1MXNJzBsfBwuvV6AZhy-fCD1r8tdX3P5a3uYc3242ynk/edit?usp=sharing) 🔒 data model.) While this adds more complexity to the underlying data model, it also allows for more granular annotations, as well as search and versioning in the future.
