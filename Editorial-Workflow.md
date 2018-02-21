@@ -1,0 +1,1 @@
+Research for the [editorial workflow](https://app.mural.ly/t/gsa6/m/gsa6/1517929311313/72d8bd4b82bd2c75230b033a36f0922fa8101a22) and designing the admin experience is still in progress.
