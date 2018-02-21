@@ -1,3 +1,3 @@
-- [Road map](https://docs.google.com/spreadsheets/d/1UqgP4GEGbsVRQfSEUuDjhMWWCg0AVjuVCOlJsbgu48w/edit#gid=0) (may not be publicly available 🔒)
+- [3–9 month development road map](https://docs.google.com/spreadsheets/d/1UqgP4GEGbsVRQfSEUuDjhMWWCg0AVjuVCOlJsbgu48w/edit#gid=0) (may not be publicly available 🔒)
 - [Policy Library importer story maps](https://app.mural.ly/t/gsa6/m/gsa6/1513117427603/e8cf13f891878cfeb218887cd76cbd055aec809f) (may not be publicly available 🔒)
 - ([Priority of agency user needs](https://app.mural.ly/t/gsa6/m/gsa6/1515784087901/575be72d492670359eab97031133fba7e684a1b4)) (may not be publicly available 🔒)
