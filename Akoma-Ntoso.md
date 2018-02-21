@@ -6,3 +6,7 @@
 - [at4am.org](http://at4am.org) (Automatic Tool for AMendments) is the tool used by the EU to mark up EU parliamentary documents.
 - [Xcental LegisPro](http://xcential.com/) is a major for-profit involved in the Akoma Ntoso standards.
 - The [Language Independent Markup Editor](http://lime.cirsfid.unibo.it) (Lime) is created by many of the academics who maintain a lot of the Akoma Ntoso standard.
+
+## Similar projects in US government
+
+- [United States Legislative Markup](https://github.com/usgpo/uslm) (USLM)
