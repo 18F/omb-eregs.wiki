@@ -15,10 +15,10 @@
 - User journeys
 - [Findings](Research-Findings)
 - [Possible questions](Future-Research-Questions)
-- Policy document content model
+- [Policy document content model]()
 
 ## Development
 
 - Design style guide
-- Content & data model
-- Information architecture
+- [Content & data model](Data-Model)
+- [Editorial workflow](Editorial-Workflow)
