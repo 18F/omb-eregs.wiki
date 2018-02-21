@@ -1,5 +1,5 @@
 ## Product Direction 
-
+- [Background](https://github.com/18F/omb-eregs/wiki/OMB-narrative)
 - Road map
 - Key metrics
 - Data sources
